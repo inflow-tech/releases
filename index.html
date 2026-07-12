@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inflow — Release Notes</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a2e;
+    --muted: #6b6b80;
+    --accent: #6d28d9;
+    --accent-soft: #f3eefc;
+    --border: #e8e8f0;
+    --card: #fafaff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14141f;
+      --fg: #ececf4;
+      --muted: #9c9cb0;
+      --accent: #a78bfa;
+      --accent-soft: #262038;
+      --border: #2a2a3a;
+      --card: #1b1b2a;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  header { margin-bottom: 3rem; }
+  header .brand {
+    font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em;
+    color: var(--accent);
+  }
+  header h1 { font-size: 2rem; letter-spacing: -0.02em; margin-top: 0.35rem; }
+  header p { color: var(--muted); margin-top: 0.5rem; max-width: 46ch; }
+  .release { margin-bottom: 2.75rem; }
+  .release > .date {
+    font-size: 0.85rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--muted); margin-bottom: 1rem;
+    padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
+  }
+  .entry {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 1.1rem 1.25rem; margin-bottom: 0.9rem;
+  }
+  .entry h2 { font-size: 1.05rem; letter-spacing: -0.01em; }
+  .entry .tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft);
+    border-radius: 999px; padding: 0.1rem 0.6rem; margin-bottom: 0.5rem;
+    text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .entry p { color: var(--fg); margin-top: 0.4rem; font-size: 0.95rem; }
+  .entry ul { margin: 0.4rem 0 0 1.1rem; font-size: 0.95rem; }
+  .entry li { margin-top: 0.25rem; }
+  footer { margin-top: 4rem; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">inflow</div>
+    <h1>Release Notes</h1>
+    <p>What's new across the inflow Portal, Manage, and Account apps.</p>
+  </header>
+
+  <section class="release">
+    <div class="date">July 12, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Deep-linkable settings tabs</h2>
+      <p>Every tab in Portal settings now has its own URL, so you can bookmark
+      a specific settings page or share a direct link with a teammate.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Account</span>
+      <h2>Smoother PayPal connection</h2>
+      <p>Connecting a PayPal account from the Account app now carries your
+      active organisation through the whole flow, so you land back exactly
+      where you started.</p>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">July 11, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal · Account</span>
+      <h2>Choose the payment options you offer</h2>
+      <p>Organisations can now enable or disable individual payment options
+      from Portal settings, and the Account app only shows payees the options
+      you've turned on. PayPal can be toggled per organisation; Venmo has been
+      retired as a payment option.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Account</span>
+      <h2>Your branding in the Account app</h2>
+      <p>The Account home page now features your organisation's logo, and the
+      organisation picker and switcher show your business name and logo — so
+      payees always know whose account they're looking at.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Platform</span>
+      <h2>Faster, more reliable delivery</h2>
+      <p>We moved our web apps to a new edge hosting platform and modernised
+      how we ship updates behind the scenes. You should see faster page loads
+      and more frequent, lower-risk releases.</p>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">July 10, 2026</div>
+    <div class="entry">
+      <span class="tag">Manage · Account</span>
+      <h2>Email sign-in everywhere</h2>
+      <p>The Manage and Account apps now use the same passwordless email
+      sign-in as Portal: enter your email, click the magic link, and you're
+      in. Manage also gains a Users page for managing your team's members.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Small fixes</h2>
+      <ul>
+        <li>Fixed an error when sorting tax forms by last name.</li>
+        <li>Removed a confusing date filter from mass payout details.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">July 9, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>New sign-in and team management</h2>
+      <p>Portal sign-in is now passwordless: sign in with an email magic link.
+      If you belong to more than one organisation, a new switcher lets you
+      jump between them, each organisation has its own URLs, and you can
+      invite and manage team members from within Portal.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Mass payout imports run in the background</h2>
+      <p>Importing a mass payout spreadsheet no longer ties up your browser.
+      Imports now process in the background and Portal shows you the progress,
+      so large files just work.</p>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">July 8, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Preview mass payout imports before committing</h2>
+      <p>Uploading a mass payout spreadsheet now shows a full preview of what
+      will change — before anything is imported. Catch formatting issues and
+      surprises up front, then commit when it looks right.</p>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">July 1–4, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Fraud monitoring suite</h2>
+      <p>A new set of tools to help you spot suspicious activity:</p>
+      <ul>
+        <li>A fraud dashboard with a watchlist of higher-risk accounts, plus
+        search and filters to dig in.</li>
+        <li>Risk indicators and a fraud score column directly on the
+        Customers list and customer pages.</li>
+        <li>A shared-details view that surfaces accounts sharing the same
+        information with each other.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">June 24, 2026</div>
+    <div class="entry">
+      <span class="tag">Manage</span>
+      <h2>Manage app overhaul</h2>
+      <p>A big usability pass on the Manage app:</p>
+      <ul>
+        <li>Refreshed design matching Portal, with a cleaner header and
+        sidebar navigation.</li>
+        <li>Payments consolidated into a single Payments section, with
+        Prenotes alongside.</li>
+        <li>Powerful payment filters: routing/account number, account type,
+        receiver, and amount.</li>
+        <li>Richer customer filters (tax-form status, ACH status, currency)
+        and pagination on all the big tables.</li>
+        <li>Batch totals shown when creating a batch, and paid payments now
+        link back to their batch.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="release">
+    <div class="date">June 23, 2026</div>
+    <div class="entry">
+      <span class="tag">Portal</span>
+      <h2>Stats page</h2>
+      <p>A new Stats page shows how your payouts break down by payment
+      method, and the Customers list gains an "ACH waiting" filter and column
+      so you can see who still needs to finish bank setup.</p>
+    </div>
+    <div class="entry">
+      <span class="tag">Manage</span>
+      <h2>Remove items from prenote batches</h2>
+      <p>Items can now be removed from a prenote batch, and the batch file is
+      regenerated automatically.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>inflow — release notes for customers. Questions? Contact your inflow
+    representative.</p>
+  </footer>
+</div>
+</body>
+</html>
